@@ -137,7 +137,7 @@ persian-gpt-from-scratch/
 
 The trained inference bundle is published separately on Hugging Face:
 
-**[PersianGPT on Hugging Face]([https://huggingface.co/Benyamin-Asadi/Persian-character-GPT])**
+**[PersianGPT on Hugging Face](https://huggingface.co/Benyamin-Asadi/Persian-character-GPT)**
 
 The model repository contains the exported model weights, configuration, and character vocabulary.
 
