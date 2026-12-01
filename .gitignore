@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Dataset
+data/raw/
+data/processed/train.txt
+data/processed/val.txt
+
+# Hugging Face model artifacts (uploaded separately)
+outputs/persiangpt/
+
+# Keep project outputs
+!outputs/training_log.json
+!outputs/persiangpt_generated.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
